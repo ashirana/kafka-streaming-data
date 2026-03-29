@@ -132,6 +132,42 @@ SELECT COUNT(*) FROM comments_kafka;
 
 ---
 
+## ❓ Why Kafka?
+
+Kafka is used to decouple data producers and consumers.
+
+- Enables real-time data processing
+- Provides fault tolerance (data is not lost if consumer fails)
+- Allows scalability with multiple consumers
+
+---
+
+## ⚠️ Challenges Faced
+
+- Docker networking issues (`localhost` vs `kafka`/`db`)
+- Kafka connection errors during setup
+- Handling duplicate data in PostgreSQL
+- Managing container dependencies
+
+---
+
+## 🧠 Internal Working
+
+- Producer sends messages to Kafka topic
+- Kafka stores messages using offsets
+- Consumer reads messages sequentially from offsets
+- Data is processed and stored in PostgreSQL
+
+---
+
+## 📈 Future Improvements
+
+- Add data deduplication (upsert logic)
+- Implement schema validation
+- Add Airflow for scheduling
+- Add Spark for large-scale processing
+- Add monitoring (Prometheus/Grafana)
+
 ## 👨‍💻 Author
 
-Ashish
+Ashish Ashish
